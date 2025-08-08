@@ -3,7 +3,10 @@ Bộ chấm code c++ tự động
 
 # Cấu trúc thư mục để code hoạt động
 
+![Screenshot 2025-08-08 214220.png](https://sf-static.upanhlaylink.com/img/image_20250808a4642b3b9c0f917ca57eada44fd13522.jpg)
+
 - <đặt tên fodel tùy ý>/
+  -main.py
   - code/
     - bai1.cpp
     - bai2.cpp
